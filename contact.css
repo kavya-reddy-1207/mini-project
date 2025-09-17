@@ -1,0 +1,21 @@
+.card{
+     height: 300px;
+    width: 300px;
+    margin:20px;
+    display: inline-block;
+    border-radius:5px ;
+    box-shadow: 0 4px 8px black;
+    overflow: hidden;
+    padding-left:20px;
+    padding-top: 10px;
+}
+
+.card:hover{
+ box-shadow: 0 8px 18px maroon;
+border: 8px rgb(0, 21, 128);
+}
+.cards{
+    margin-top:20px;
+    display: flex;
+    justify-content: center;
+}

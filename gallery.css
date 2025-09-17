@@ -1,0 +1,27 @@
+.gallery-container{
+      height: 300px;
+    width: 300px;
+    margin:20px;
+    display: inline-block;
+    border-radius:5px ;
+    box-shadow: 0 4px 8px black;
+    overflow: hidden;
+}
+.gallery-container:hover{
+   box-shadow: 0 8px 18px maroon;
+border: 8px rgb(0, 21, 128);
+}
+img{
+   height: 150px;
+   width: 300px;
+}
+.gallery{
+    display: flex;
+    justify-content: center;
+}
+.card{
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-left: 5px;
+    border-radius: 5px;
+}
